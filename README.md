@@ -1,6 +1,6 @@
 # Remitly US 分流规则
 
-适用于 Remitly 美国站及其 iOS、Android App 的域名规则。当前版本有 7 条规则，基于公开网页、主机记录和已确认的专属托管入口。实际 App 流程的验证范围见下表。
+适用于 Remitly 美国站及其 iOS、Android App 的域名规则。当前版本从 93 个审计域名中保留 8 条规则，另有 24 个具体主机已被上级后缀覆盖，包括 `api.remitly.io`、`cardpayments.remitly.io` 和 `media.remitly.io`。需要补查的 App 流程见下表。
 
 | 客户端 | 规则文件 | 订阅方式 |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ rules:
 | 注册及登录 | 已检查美区公开入口和页面依赖。凭证提交、验证码、登录成功后跳转仍需要实际会话证据。 |
 | 汇率及费用 | 已核对公开美元汇率页。特定收款方式、费率和最终费用仍需要实际流程证据。 |
 | 客服 | 已核对公开帮助页、五个客服前端脚本及公开联系页引用的 Salesforce 专属租户。租户根路径跳转后的采样返回 503，实时聊天仍待验证。 |
-| App 深度链接 | 官方美区页面直接使用专属 AppsFlyer OneLink 下载入口。系统完成唤起、回跳及 WebView 行为仍需两端日志。 |
+| App 深度链接、客服短链 | 美国官网和专属 OneLink 主机均发布 iOS、Android 的 App 关联文件。公开品牌短链 `remit.ly` 仍跳转到 Remitly 官网。实际唤起、回跳及 WebView 行为仍需两端日志。 |
 | App 启动、账户、收款人、订单、支付、通知 | 软件商店与公开卡产品页确认业务存在。初始化、登录后账户信息、收款人管理、订单状态、支付/3DS、通知投递和 WebView 均缺少真实请求记录。 |
 
 验证记录见 [逐域审计](audit/Domain-Audit.csv)、[第三方依赖](audit/ThirdParty-Audit.md)、[待确认与验证限制](audit/Unverified-Domains.md) 和 [证据来源](SOURCES.md)。

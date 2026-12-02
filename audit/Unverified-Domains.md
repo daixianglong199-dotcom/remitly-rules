@@ -1,6 +1,6 @@
 # 待确认与验证边界
 
-[逐域审计 CSV](Domain-Audit.csv) 覆盖 82 个不同域名。4 个第一方根域和 3 个专属托管主机进入规则。23 个已确认的主机由父后缀覆盖，39 个候选排除，13 个待确认。确认归属或专属托管关系共 45 个，其中 42 个为第一方命名空间、已核实品牌站或公开注册域，3 个为专属托管。
+[逐域审计 CSV](Domain-Audit.csv) 覆盖 93 个不同域名。5 个第一方根域和 3 个专属托管主机进入规则。24 个主机由父后缀覆盖，48 个候选排除，13 个待确认。确认归属或专属托管关系共 48 个，其中 45 个为第一方命名空间、已核实品牌站或公开注册域，3 个为专属托管。
 
 ## 独立归属或业务用途待确认
 
@@ -12,6 +12,7 @@
 - `remitly.me`、`remitly.cash`、`remitly.xyz` 的公开注册资料列有 Remitly 机构，当前均无公开根域 A/AAAA。 [IANA 根区数据库](https://www.iana.org/domains/root/db)
 - 11 个原有地区域和补查的 `remitly.at` 均观察到 301 跳转和有效 TLS。加拿大、英国、澳洲、德国、西班牙、法国、奥地利的入口跳到相应国家／地区页面。 `remitly.com.mx`、`remitly.eu`、`remitly.jp`、`remitly.mx` 当次跳到通用首页，尚无美区服务直接引用证据。详见 CSV 的 `http_root` 列。
 - `access.remitly.com` 与 `remitlyweb-assets-prod.int.remitly.com` 当次为 NXDOMAIN，已由第一方后缀自然覆盖。 `ablink.info.remitly.com` 有公开 DNS 和证书，邮件中的实际流量仍待核验。
+- `passbook.app`、`help.passbook.app` 属于历史产品 Passbook。Remitly 已停止该产品，原有的 `passbook-api.remitly.io` 仍在 `remitly.io` 后缀下。另有 `www.remit.ly` 返回 NXDOMAIN，正式规则精确匹配可用的短链根域 `remit.ly`。 [停止服务说明](https://www.remitly.com/us/tr/help/article/passbook-closing)
 
 ## 需要真实 App 日志补充
 

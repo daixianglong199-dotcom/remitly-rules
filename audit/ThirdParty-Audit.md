@@ -17,3 +17,5 @@
 公开来源另补查 `wa.onelink.me`、`impressions.onelink.me`、`bigidcmp.cloud`、`service.force.com`、`cdn.plaid.com`、`inquiry.withpersona.com`、`sdk.onfido.com`、`assets.onfido.com`、`applepay.cdn-apple.com` 和 `pay.google.com`，均为共用服务。 `remitly.tod8mp.net` 关联网页营销归因请求，归在监测和归因。 [帮助页](https://www.remitly.com/us/en/help) · [公开网页观测](https://radar.noxtica.com/p/remitly/network)
 
 共用服务、监测和待确认主机沿用客户端中原有的路由策略。
+
+后续 GitHub 规则比对还核对了 `plaid.com`、`production.plaid.com`、`secure.plaid.com`、`analytics.plaid.com`、`salesforceliveagent.com` 和 `d435v9-inapps.appsflyersdk.com`。Plaid 与 Salesforce 的共用接口和 AppsFlyer 的 SDK 归因端点均留在审计中。 [上游候选规则](https://github.com/LeiyuG/Surge/blob/01e8971c3ab1f181fb00b4a7db25b21a21665a55/rules/Remitly.list) · [Plaid](https://plaid.com/docs/api/#api-host) · [Salesforce](https://help.salesforce.com/s/articleView?id=sf.setup_domains.htm&type=5)
